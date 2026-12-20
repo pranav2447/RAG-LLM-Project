@@ -1,0 +1,9 @@
+numpy>=1.24
+rank_bm25>=0.2.2
+datasets>=2.18
+sentence-transformers>=4.0      # dense retriever, cross-encoder reranker, reranker fine-tuning
+transformers>=4.45
+torch>=2.2
+accelerate>=0.30                # device_map="auto" for the hf backend
+requests>=2.31                  # openai-compatible backend (vLLM / Ollama)
+# optional, for fast generation on a GPU:  pip install vllm
